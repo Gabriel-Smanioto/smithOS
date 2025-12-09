@@ -1,0 +1,8 @@
+{
+  "name": "SmithOS",
+  "description": "A spatial computing architecture designed for SENAI, using MediaPipe for hand tracking and bespoke, secure local AI for personalized interactions.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
